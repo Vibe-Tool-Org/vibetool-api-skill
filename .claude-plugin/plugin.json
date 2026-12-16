@@ -26,5 +26,9 @@
       "description": "The API key of one of your apps: open the app in the console (api.vibetool.org/console), tab API Keys. It starts with vt_.",
       "sensitive": true
     }
-  }
+  },
+  "displayName": "VibeTool API",
+  "repository": "https://github.com/Vibe-Tool-Org/vibetool-api-skill",
+  "supportUrl": "https://api.vibetool.org/contact",
+  "termsOfServiceUrl": "https://api.vibetool.org/terms"
 }
