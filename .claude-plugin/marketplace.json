@@ -1,6 +1,9 @@
 {
   "name": "vibetool",
-  "owner": { "name": "VibeTool", "url": "https://vibetool.org" },
+  "owner": {
+    "name": "VibeTool",
+    "url": "https://vibetool.org"
+  },
   "plugins": [
     {
       "name": "vibetool-api",
@@ -10,5 +13,8 @@
       "category": "development",
       "homepage": "https://api.vibetool.org/docs/mcp"
     }
-  ]
+  ],
+  "metadata": {
+    "description": "Agent skill and MCP server for VibeTool API, a hosted backend for mobile apps and websites."
+  }
 }

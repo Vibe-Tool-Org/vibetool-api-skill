@@ -2,8 +2,21 @@
   "name": "vibetool-api",
   "description": "Agent skill and MCP server for VibeTool API: a hosted backend (database, files, user sign-in, email) for mobile apps and websites.",
   "version": "1.0.0",
-  "author": { "name": "VibeTool", "url": "https://vibetool.org" },
+  "author": {
+    "name": "VibeTool",
+    "url": "https://vibetool.org"
+  },
   "homepage": "https://api.vibetool.org/docs/mcp",
   "license": "MIT",
-  "keywords": ["backend", "mcp", "database", "storage", "expo", "flutter", "kotlin"]
+  "keywords": [
+    "backend",
+    "mcp",
+    "database",
+    "storage",
+    "expo",
+    "flutter",
+    "kotlin"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://api.vibetool.org/privacy"
 }
