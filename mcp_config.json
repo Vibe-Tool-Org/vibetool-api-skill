@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "vibetool-api": {
+      "serverUrl": "https://api.vibetool.org/mcp",
+      "headers": {
+        "Authorization": "Bearer ${VIBETOOL_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "VIBETOOL_API_KEY",
+          "title": "VibeTool API key",
+          "description": "Your own key (starts with vt_). Stored by Antigravity, never sent anywhere except api.vibetool.org.",
+          "link": "https://api.vibetool.org/console/"
+        }
+      ]
+    }
+  }
+}
