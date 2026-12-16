@@ -3,7 +3,7 @@
   "name": "org.vibetool.api/vibetool-api",
   "title": "VibeTool API",
   "description": "Read and change your VibeTool API app's database, files, email and plan from an AI agent.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://api.vibetool.org/docs/mcp",
   "remotes": [
     {
