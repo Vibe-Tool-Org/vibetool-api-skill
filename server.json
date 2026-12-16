@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.vibetool.api/vibetool-api",
+  "title": "VibeTool API",
+  "description": "Read and change your VibeTool API app's database, files, email and plan from an AI agent.",
+  "version": "1.0.0",
+  "websiteUrl": "https://api.vibetool.org/docs/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.vibetool.org/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your app's API key from the VibeTool API console, as: Bearer vt_...",
+          "isRequired": true,
+          "isSecret": true,
+          "placeholder": "Bearer vt_..."
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Vibe-Tool-Org/vibetool-api-skill",
+    "source": "github"
+  }
+}
