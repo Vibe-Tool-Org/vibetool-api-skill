@@ -2,7 +2,7 @@
 name: vibetool-api
 description: Build and operate the backend of a mobile app or website on VibeTool API (api.vibetool.org), a hosted backend with a per-app SQLite database, file storage, end-user sign-in and email behind one API key. Use when the user mentions VibeTool API, api.vibetool.org, a vt_ API key or X-API-Key, or wants a simple hosted backend for an Expo, Flutter, Kotlin, React or Next.js app; when connecting an app to its tables, uploading files, handling plan limits (HTTP 402) or rate limits, writing the schema migration JSON, or connecting an AI agent through the VibeTool MCP server.
 license: MIT
-compatibility: Needs network access to https://api.vibetool.org and an app API key (starts with vt_) from the user's VibeTool API console. The MCP server needs an agent that supports remote HTTP MCP servers with custom headers. 
+compatibility: Needs network access to https://api.vibetool.org and an app API key (starts with vt_) from the user's VibeTool API console. The MCP server needs an agent that supports remote HTTP MCP servers with custom headers.
 metadata:
   author: VibeTool
   version: "1.0.0"
