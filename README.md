@@ -4,7 +4,7 @@
 
 This repository holds what an AI agent needs to build on it:
 
-- **`skills/vibetool-api`**: an [Agent Skill](https://agentskills.io) (`SKILL.md` plus references and a smoke-test script). It teaches an agent how the API works, how to keep the key safe, how to write the schema migration, client code for Expo, Flutter, Kotlin and the web, and how to handle plan limits.
+- **`skills/vibetool-api`**: an [Agent Skill](https://agentskills.io) (`SKILL.md` plus references and a smoke-test guide). It teaches an agent how the API works, how to keep the key safe, how to write the schema migration, client code for Expo, Flutter, Kotlin and the web, and how to handle plan limits.
 - **`.mcp.json` / `server.json`**: the connection details for the **MCP server** at `https://api.vibetool.org/mcp`, which lets the agent read the schema, read and change rows, handle files and check the plan, using the app's API key.
 
 You need an account and an app with an API key: https://api.vibetool.org/console/ (open the app, then **API Keys**).
@@ -31,7 +31,7 @@ As a Claude Code plugin (skill and MCP server together):
 /plugin marketplace add Vibe-Tool-Org/vibetool-api-skill
 /plugin install vibetool-api@vibetool
 ```
-Set `VIBETOOL_API_KEY` in your environment before starting Claude Code.
+Claude Code asks for your app's API key when you enable the plugin and keeps it as a secret setting.
 
 ## Connect the MCP server
 
@@ -39,7 +39,7 @@ Claude Code:
 
 ```bash
 claude mcp add --transport http vibetool-api https://api.vibetool.org/mcp \
-  --header "Authorization: Bearer $VIBETOOL_API_KEY"
+  --header "Authorization: Bearer YOUR_API_KEY"
 ```
 
 Cursor, VS Code, Gemini CLI, Codex CLI and apps that only start local programs: https://api.vibetool.org/docs/mcp

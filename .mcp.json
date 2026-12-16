@@ -3,7 +3,9 @@
     "vibetool-api": {
       "type": "http",
       "url": "https://api.vibetool.org/mcp",
-      "headers": { "Authorization": "Bearer ${VIBETOOL_API_KEY}" }
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
     }
   }
 }

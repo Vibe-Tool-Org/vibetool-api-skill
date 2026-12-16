@@ -22,10 +22,10 @@ List parameters: `limit` (1 to 100, default 25), `offset`, `order_by` (a column)
 
 ```bash
 curl "https://api.vibetool.org/api/v1/db/items?done=0&order_by=id&order=desc&limit=10" \
-  -H "X-API-Key: $VIBETOOL_API_KEY"
+  -H "X-API-Key: YOUR_API_KEY"
 
 curl -X POST "https://api.vibetool.org/api/v1/db/items" \
-  -H "X-API-Key: $VIBETOOL_API_KEY" -H "Content-Type: application/json" \
+  -H "X-API-Key: YOUR_API_KEY" -H "Content-Type: application/json" \
   -d '{"title":"Hilsa","qty":1}'
 ```
 
@@ -57,7 +57,7 @@ Send the user's token as `X-User-Token` next to the API key on requests made for
 
 ```bash
 curl -X POST "https://api.vibetool.org/api/v1/storage" \
-  -H "X-API-Key: $VIBETOOL_API_KEY" -F "file=@photo.jpg" -F "public=1"
+  -H "X-API-Key: YOUR_API_KEY" -F "file=@photo.jpg" -F "public=1"
 ```
 
 Allowed types: jpg, jpeg, png, gif, webp, svg, pdf, txt, csv, json, mp3, mp4, webm, zip, doc, docx, xls, xlsx.

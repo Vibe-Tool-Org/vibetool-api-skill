@@ -12,12 +12,12 @@ An MCP server lets an AI agent work with the app's backend directly: read the sc
 Claude Code:
 ```bash
 claude mcp add --transport http vibetool-api https://api.vibetool.org/mcp \
-  --header "Authorization: Bearer $VIBETOOL_API_KEY"
+  --header "Authorization: Bearer YOUR_API_KEY"
 ```
 
-Cursor (`~/.cursor/mcp.json` or the project's `.cursor/mcp.json`), VS Code (`.vscode/mcp.json`, use `"servers"` and `"type": "http"`), Gemini CLI, Codex CLI and others: use the URL above and the Authorization header. Keep the key in an environment variable or the client's secret input, not in a committed file. See the guide for each client's exact format.
+Cursor (`~/.cursor/mcp.json` or the project's `.cursor/mcp.json`), VS Code (`.vscode/mcp.json`, use `"servers"` and `"type": "http"`), Gemini CLI, Codex CLI and others: use the URL above and the Authorization header. Keep the key in the client's secret input, not in a committed file. See the guide for each client's exact format.
 
-If a client only supports local (stdio) servers: `npx -y mcp-remote https://api.vibetool.org/mcp --header "Authorization: Bearer ${VIBETOOL_API_KEY}"`.
+If a client only supports local (stdio) servers: `npx -y mcp-remote https://api.vibetool.org/mcp --header "Authorization:Bearer YOUR_API_KEY"`.
 
 ## Tools
 

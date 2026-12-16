@@ -2,7 +2,7 @@
 name: vibetool-api
 description: Build and operate the backend of a mobile app or website on VibeTool API (api.vibetool.org), a hosted backend with a per-app SQLite database, file storage, end-user sign-in and email behind one API key. Use when the user mentions VibeTool API, api.vibetool.org, a vt_ API key or X-API-Key, or wants a simple hosted backend for an Expo, Flutter, Kotlin, React or Next.js app; when connecting an app to its tables, uploading files, handling plan limits (HTTP 402) or rate limits, writing the schema migration JSON, or connecting an AI agent through the VibeTool MCP server.
 license: MIT
-compatibility: Needs network access to https://api.vibetool.org and an app API key (starts with vt_) from the user's VibeTool API console. The MCP server needs an agent that supports remote HTTP MCP servers with custom headers. The smoke-test script needs Node.js 18 or newer.
+compatibility: Needs network access to https://api.vibetool.org and an app API key (starts with vt_) from the user's VibeTool API console. The MCP server needs an agent that supports remote HTTP MCP servers with custom headers. 
 metadata:
   author: VibeTool
   version: "1.0.0"
@@ -20,7 +20,7 @@ VibeTool API is a hosted backend for mobile apps and websites. Every **app** a c
 
 ## Step 0: get access without exposing the key
 
-1. Ask the user for the key only through the way they already use for secrets: an environment variable `VIBETOOL_API_KEY`, a `.env` file that is git-ignored, or the MCP client's own header setting. Do not ask them to paste it into the chat, and never print it, log it or write it into a committed file.
+1. Get the key only the way the user already keeps secrets: the plugin's or MCP client's own key setting, a git-ignored `.env` file, or their secret manager. Do not ask them to paste it into the chat, and never print it, log it or write it into a committed file.
 2. If the key is missing, tell them where to get one: Console, open the app, tab **API Keys**.
 3. Prefer the **MCP tools** when this agent has the `vibetool-api` MCP server connected (see `references/mcp.md`). Otherwise call the REST API with `curl`, `fetch` or the project's own HTTP client.
 
@@ -29,7 +29,7 @@ VibeTool API is a hosted backend for mobile apps and websites. Every **app** a c
 1. **Check the plan and the schema.** MCP: `get_plan_status`, `get_schema`. REST: `GET /db`. Never guess table or column names.
 2. **Missing tables? Write a migration, do not try to create them through the API.** Tables are created in the console (app, tab **Schema / Migrations**) by pasting one JSON object. Read `references/migrations.md`, write the migration, give it to the user to paste, then check with `get_schema` that the tables exist.
 3. **Write the client code** that matches the real schema. Use `references/mobile-recipes.md` for Expo / React Native, Flutter, Kotlin and web or Next.js.
-4. **Test one read and one write** (the MCP tools, `scripts/smoke-test.mjs` or `curl`) before saying the work is done. Delete test rows you created.
+4. **Test one read and one write** (the MCP tools, or the curl commands in `references/smoke-test.md`) before saying the work is done. Delete test rows you created.
 5. **Handle the errors** in `references/plan-limits-and-errors.md` in the app itself, not only in the happy path.
 
 ## Rules that are easy to get wrong
@@ -62,4 +62,4 @@ VibeTool API is a hosted backend for mobile apps and websites. Every **app** a c
 - `references/mobile-recipes.md`: API client code for Expo, Flutter, Kotlin and web
 - `references/mcp.md`: connecting this agent to the MCP server, the tools and what they do
 - `references/plan-limits-and-errors.md`: statuses, the 402 plan limit and what to do about each
-- `scripts/smoke-test.mjs`: checks the key, lists tables, and can write and delete one test row
+- `references/smoke-test.md`: curl commands that check the key, list the tables, and write and delete one test row

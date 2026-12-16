@@ -7,7 +7,8 @@ Read the key from configuration. Never commit it. All examples use the base URL 
 ```ts
 // lib/api.ts
 const BASE = 'https://api.vibetool.org/api/v1';
-const KEY = process.env.EXPO_PUBLIC_VT_KEY!; // a client key: see "A key inside a mobile app" in SKILL.md
+import Constants from 'expo-constants';
+const KEY = Constants.expoConfig?.extra?.vtApiKey as string; // set in app.config.js; a client key: see "A key inside a mobile app" in SKILL.md
 
 export class ApiError extends Error {
   constructor(public status: number, message: string, public code?: string, public limit?: string) { super(message); }
