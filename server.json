@@ -23,5 +23,14 @@
   "repository": {
     "url": "https://github.com/Vibe-Tool-Org/vibetool-api-skill",
     "source": "github"
-  }
+  },
+  "icons": [
+    {
+      "src": "https://api.vibetool.org/assets/mcp-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
 }
