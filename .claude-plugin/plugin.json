@@ -1,7 +1,7 @@
 {
   "name": "vibetool-api",
   "description": "Agent skill and MCP server for VibeTool API: a hosted backend (database, files, user sign-in, email) for mobile apps and websites.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "Abu Sayed",
     "url": "https://vibetool.org"
@@ -19,14 +19,6 @@
   ],
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://api.vibetool.org/privacy",
-  "userConfig": {
-    "api_key": {
-      "type": "string",
-      "title": "VibeTool API key",
-      "description": "The API key of one of your apps: open the app in the console (api.vibetool.org/console), tab API Keys. It starts with vt_.",
-      "sensitive": true
-    }
-  },
   "displayName": "VibeTool API",
   "repository": "https://github.com/Vibe-Tool-Org/vibetool-api-skill",
   "supportUrl": "https://api.vibetool.org/contact",

@@ -147,7 +147,7 @@ Run calls off the main thread (coroutines with `Dispatchers.IO`).
 ```ts
 // app/api/items/route.ts (Next.js App Router): the browser calls /api/items, only the server knows the key
 const BASE = 'https://api.vibetool.org/api/v1';
-const headers = { 'X-API-Key': process.env.VIBETOOL_API_KEY!, 'Content-Type': 'application/json' };
+const headers = { 'X-API-Key': 'YOUR_VIBETOOL_API_KEY', 'Content-Type': 'application/json' };
 
 export async function GET() {
   const r = await fetch(`${BASE}/db/items?limit=50`, { headers, cache: 'no-store' });

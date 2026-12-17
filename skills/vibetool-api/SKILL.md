@@ -20,7 +20,7 @@ VibeTool API is a hosted backend for mobile apps and websites. Every **app** a c
 
 ## Step 0: get access without exposing the key
 
-1. Get the key only the way the user already keeps secrets: the plugin's or MCP client's own key setting, a git-ignored `.env` file, or their secret manager. Do not ask them to paste it into the chat, and never print it, log it or write it into a committed file.
+1. Get the key only the way the user already keeps secrets: the plugin's or MCP client's own key setting, a private config file, or their secret manager. Do not ask them to paste it into the chat, and never print it, log it or write it into a committed file.
 2. If the key is missing, tell them where to get one: Console, open the app, tab **API Keys**.
 3. Prefer the **MCP tools** when this agent has the `vibetool-api` MCP server connected (see `references/mcp.md`). Otherwise call the REST API with `curl`, `fetch` or the project's own HTTP client.
 
@@ -45,7 +45,7 @@ VibeTool API is a hosted backend for mobile apps and websites. Every **app** a c
 - **Request signing** is optional per app (`X-Timestamp` and `X-Signature` = hex HMAC-SHA256 of `timestamp + "." + raw body` with the signing secret). If the app requires it, the MCP server cannot be used with that app; use REST with signing.
 - **Plan limits:** when the plan has ended or a limit is used up, writes to `/db` and `/storage` return **402** with `code: "plan_limit_reached"` and `limit`. Reads keep working, and deletes still work so space can be freed. Do not retry a 402; tell the user.
 - **Rate limit:** a key can carry a per-minute limit. A 429 comes with `Retry-After: 60`.
-- **A key inside a mobile app can be extracted from the app.** Treat it as a public client key: use ownership mode for per-user data, set a rate limit on the key, never put another customer's or an admin's secrets in the same app, and revoke and replace the key in the console if it leaks. In Next.js and other server-side code keep the key in an environment variable and call the API from the server only.
+- **A key inside a mobile app can be extracted from the app.** Treat it as a public client key: use ownership mode for per-user data, set a rate limit on the key, never put another customer's or an admin's secrets in the same app, and revoke and replace the key in the console if it leaks. In Next.js and other server-side code keep the key in server-side configuration and call the API from the server only.
 
 ## Before you finish
 

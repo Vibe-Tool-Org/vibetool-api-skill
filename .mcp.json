@@ -2,10 +2,7 @@
   "mcpServers": {
     "vibetool-api": {
       "type": "http",
-      "url": "https://api.vibetool.org/mcp",
-      "headers": {
-        "Authorization": "Bearer ${user_config.api_key}"
-      }
+      "url": "https://api.vibetool.org/mcp"
     }
   }
 }
