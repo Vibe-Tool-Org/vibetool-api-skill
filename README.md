@@ -1,5 +1,7 @@
 # VibeTool API: agent skill and MCP server
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/vibe-tool-org/vibetool-api-skill)](https://m8ven.ai/mcp/vibe-tool-org/vibetool-api-skill?s=readme)
+
 [VibeTool API](https://api.vibetool.org) is a hosted backend for mobile apps and websites: a database, file storage, end-user sign-in and email for each app, behind one API key, with a free trial and plans paid in Taka or US dollars.
 
 This repository holds what an AI agent needs to build on it:
